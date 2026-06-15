@@ -95,6 +95,7 @@ def calculate_points(level, streak=0):
     return base.get(level, 10) + bonus
 
 def game():
+    print("from Siberia")
     print('''
 ••••••••••  ••      ••    ••••••          ••••••••••    ••••••      ••••••    
 ••••••••••  ••      ••    ••••••          ••••••••••    ••••••      ••••••    
